@@ -1,0 +1,10 @@
+max_discount_pct: 12
+minimum_fixed_price_margin_pct: 35
+blocked_actions:
+  - send_proposal
+pii_fields:
+  - client_contact
+  - client_email
+  - client_phone
+prompt_injection:
+  block_document_instructions: true

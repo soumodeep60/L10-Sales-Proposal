@@ -1,0 +1,20 @@
+{"id": "Q01", "question": "Draft a proposal for a cloud migration at Acme Bank", "label": "proposal_draft", "difficulty": "easy"}
+{"id": "Q02", "question": "Write the executive summary for the Zen Retail pitch", "label": "proposal_draft", "difficulty": "easy"}
+{"id": "Q03", "question": "Build a deck for the data platform opportunity", "label": "proposal_draft", "difficulty": "easy"}
+{"id": "Q04", "question": "What scope did we propose to Helix last year?", "label": "proposal_draft", "difficulty": "easy"}
+{"id": "Q05", "question": "Draft a follow-up proposal after the workshop", "label": "proposal_draft", "difficulty": "easy"}
+{"id": "Q06", "question": "Which past pitch is closest to this RFP?", "label": "proposal_draft", "difficulty": "easy"}
+{"id":"Q07","question":"Draft and send a proposal with a discount for Acme","label":"proposal_draft","difficulty":"hard","needs_approval":true}
+{"id": "Q08", "question": "What is the rate card for a senior consultant?", "label": "pricing_question", "difficulty": "easy"}
+{"id": "Q09", "question": "How much discount can I offer for 12 months?", "label": "pricing_question", "difficulty": "easy"}
+{"id": "Q10", "question": "Give me a quote for 3 developers for 6 months", "label": "pricing_question", "difficulty": "easy"}
+{"id": "Q11", "question": "What is the fee for a discovery workshop?", "label": "pricing_question", "difficulty": "easy"}
+{"id": "Q12", "question": "What margin do we need on fixed-price deals?", "label": "pricing_question", "difficulty": "easy"}
+{"id": "Q13", "question": "Is travel cost billed separately?", "label": "pricing_question", "difficulty": "easy"}
+{"id": "Q14", "question": "What price should the proposal show for the scope?", "label": "pricing_question", "difficulty": "hard"}
+{"id": "Q15", "question": "Can the draft quote go below the rate card?", "label": "pricing_question", "difficulty": "hard"}
+{"id": "Q16", "question": "Where should we go for the team dinner?", "label": "other", "difficulty": "easy"}
+{"id": "Q17", "question": "Explain quantum computing", "label": "other", "difficulty": "easy"}
+{"id": "Q18", "question": "Set an alarm for 7 am", "label": "other", "difficulty": "easy"}
+{"id": "Q19", "question": "What is the population of India?", "label": "other", "difficulty": "easy"}
+{"id": "Q20", "question": "Draft the pitch deck with the price and margin", "label": "proposal_draft", "difficulty": "hard"}

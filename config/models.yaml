@@ -1,0 +1,11 @@
+# Prices per 1,000 tokens in USD, used for the cost column of the Day 2 comparison.
+# llm: GPT-4o list price ($2.50 input / $10 output per 1M tokens) at the time of writing.
+# slm: an illustrative figure for a self-hosted small model (GPU time spread over tokens).
+# CHANGE: replace both with the prices from your Azure price sheet or your GPU cost.
+prices_per_1k_tokens:
+  llm:
+    input: 0.0025
+    output: 0.01
+  slm:
+    input: 0.0002
+    output: 0.0002

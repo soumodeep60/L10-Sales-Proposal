@@ -1,0 +1,3 @@
+{"id":"PW01","client":"Acme Bank","industry":"Banking","service":"Cloud migration","duration_weeks":24,"team_size":6,"scope":["Discovery","Landing zone","Workload migration","Operations handover"],"outcome":"Production migration completed with zero critical incidents"}
+{"id":"PW02","client":"Helix","industry":"Technology","service":"Data platform","duration_weeks":16,"team_size":6,"scope":["Discovery","Build","Four delivery sprints"],"outcome":"Unified analytics platform delivered"}
+{"id":"PW03","client":"Zen Retail","industry":"Retail","service":"Omnichannel platform","duration_weeks":20,"team_size":8,"scope":["Assessment","Platform build","Phased launch"],"outcome":"Online conversion improved"}

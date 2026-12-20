@@ -1,0 +1,62 @@
+# Day-wise checks. The same list drives: python tools/check_progress.py (you), the React Progress page,
+# and the evaluator at 5:25 pm. Each check scores 0 / 1 / 2; 10 checks = /20 per day.
+# Automated checks are scored here. Reviewer checks are scored by the evaluator; here you see if they are ready.
+days:
+  - day: 2
+    title: Core AI, SLMs, vLLM
+    checks:
+      - {n: 1, kind: automated, check: "llm.py switches model by baseURL only", how: {type: pytest, test: test_endpoint_switch_by_base_url}}
+      - {n: 2, kind: automated, check: "reports/day2_comparison.csv has 20 rows", how: {type: csv_rows, path: reports/day2_comparison.csv, rows: 20}}
+      - {n: 3, kind: automated, check: "Router labels at least 80% correctly", how: {type: pytest, test: test_router_accuracy_at_least_80_percent}}
+      - {n: 4, kind: automated, check: "Hard and off-topic cases fall back to the LLM", how: {type: pytest, test: test_hard_cases_fall_back_to_llm}}
+      - {n: 5, kind: automated, check: "Express /api/ask returns model, tokens, latency", how: {type: jest, test: "returns model, tokens and latency from /api/ask"}}
+      - {n: 6, kind: reviewer, check: "Decision note cites numbers from the CSV", how: {type: note, path: docs/decision_note.md, must_include: ["accuracy", "latency", "cost"]}}
+      - {n: 7, kind: reviewer, check: "Router threshold justified", how: {type: note, path: docs/decision_note.md, must_include: ["threshold"]}}
+      - {n: 8, kind: reviewer, check: "Temperature and token effects explained", how: {type: note, path: docs/decision_note.md, must_include: ["temperature", "token"]}}
+      - {n: 9, kind: reviewer, check: "No keys in code (.env only)", how: {type: no_secrets}}
+      - {n: 10, kind: reviewer, check: "React shows which model answered", how: {type: vitest, test: "shows which model answered, tokens and latency"}}
+  - day: 3
+    title: Custom agents, approval, RBAC
+    checks:
+      - {n: 1, kind: automated, check: "Agent completes 3 sample requests end to end", how: {type: pytest, test: test_agent_completes_three_sample_requests}}
+      - {n: 2, kind: automated, check: "At least 3 tools with Pydantic input schemas", how: {type: pytest, test: test_at_least_three_tools_with_pydantic_schemas}}
+      - {n: 3, kind: automated, check: "Risky tool returns awaiting_approval", how: {type: pytest, test: test_risky_tool_returns_awaiting_approval}}
+      - {n: 4, kind: automated, check: "Manager approve resumes the run", how: {type: pytest, test: test_manager_approve_resumes_the_run}}
+      - {n: 5, kind: automated, check: "Analyst calling approve gets 403", how: {type: jest, test: "refuses approve for an analyst with 403"}}
+      - {n: 6, kind: reviewer, check: "Audit row for every tool call and approval", how: {type: pytest, test: test_audit_row_for_every_tool_call_and_approval}}
+      - {n: 7, kind: reviewer, check: "Checkpoint survives an agent restart", how: {type: pytest, test: test_checkpoint_survives_an_agent_restart}}
+      - {n: 8, kind: reviewer, check: "Tool descriptions are specific to the domain", how: {type: note, path: docs/day3_run_walkthrough.md, must_include: ["tool", "checkpoint", "approval"]}}
+      - {n: 9, kind: reviewer, check: "Express passes only user_id and role, never the JWT", how: {type: jest, test: "lets a manager approve, sends only user_id and role, and empties the queue"}}
+      - {n: 10, kind: reviewer, check: "Manager queue shows the proposed action clearly", how: {type: vitest, test: "shows the proposed action with approve and reject"}}
+  - day: 4
+    title: Tracing, evaluation, guardrails
+    checks:
+      - {n: 1, kind: automated, check: "One trace ID spans Express and the agent"}
+      - {n: 2, kind: automated, check: "golden.jsonl has at least 20 cases, 3 injection"}
+      - {n: 3, kind: automated, check: "CI gate fails below threshold (a red run exists)"}
+      - {n: 4, kind: automated, check: "Injected document is blocked"}
+      - {n: 5, kind: automated, check: "Disallowed tool call is refused"}
+      - {n: 6, kind: reviewer, check: "No PII in traces"}
+      - {n: 7, kind: reviewer, check: "Threshold value justified"}
+      - {n: 8, kind: reviewer, check: "Golden cases cover the risky action"}
+      - {n: 9, kind: reviewer, check: "Guardrail errors reach the UI with a clear message"}
+      - {n: 10, kind: reviewer, check: "Trace view shows tokens, cost, latency"}
+  - day: 5
+    title: Multi-agent and deployment
+    checks:
+      - {n: 1, kind: automated, check: "Supervisor routes to 3 specialists"}
+      - {n: 2, kind: automated, check: "Retriever has no write tool"}
+      - {n: 3, kind: automated, check: "Turn limit stops a loop test"}
+      - {n: 4, kind: automated, check: "Token budget stops a long run"}
+      - {n: 5, kind: automated, check: "Live URL health check returns 200"}
+      - {n: 6, kind: reviewer, check: "Secrets in Key Vault, none in repo"}
+      - {n: 7, kind: reviewer, check: "Managed identity used"}
+      - {n: 8, kind: reviewer, check: "Per-agent permission table complete"}
+      - {n: 9, kind: reviewer, check: "React shows each agent's steps"}
+      - {n: 10, kind: reviewer, check: "Rollback step documented"}
+  - day: 6
+    title: Capstone
+    checks:
+      - {n: 1, kind: automated, check: "All earlier tests green"}
+      - {n: 2, kind: automated, check: "Evidence checklist complete"}
+      - {n: 3, kind: reviewer, check: "Live 5-minute backend walkthrough, no AI tools"}

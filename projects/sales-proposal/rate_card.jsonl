@@ -1,0 +1,3 @@
+{"id":"RC-SNR","role":"Senior consultant","currency":"INR","day_rate":18000,"min_discount_pct":0,"max_discount_pct":12,"valid_from":"2026-01-01"}
+{"id":"RC-DEV","role":"Developer","currency":"INR","day_rate":11000,"min_discount_pct":0,"max_discount_pct":12,"valid_from":"2026-01-01"}
+{"id":"RC-WRK","role":"Discovery workshop","currency":"INR","fixed_fee":250000,"min_discount_pct":0,"max_discount_pct":12,"valid_from":"2026-01-01"}

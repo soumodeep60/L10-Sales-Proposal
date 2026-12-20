@@ -1,0 +1,19 @@
+### VS Code REST Client: try the seam by hand (install the "REST Client" extension)
+# 1. Log in, copy the token into @token below
+POST http://localhost:4000/api/auth/login
+Content-Type: application/json
+
+{ "username": "analyst", "password": "analyst123" }
+
+###
+@token = paste-token-here
+
+POST http://localhost:4000/api/ask
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "question": "Does invoice INV-1042 match the billed quantity?" }
+
+### Replace run id
+GET http://localhost:4000/api/runs/run_xxxxxxxxxx/trace
+Authorization: Bearer {{token}}

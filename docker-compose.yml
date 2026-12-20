@@ -1,0 +1,26 @@
+# docker compose up --build   ->  http://localhost:5173
+# Mongo is started now so the stack does not change on Day 3, when the audit log and checkpoints move there.
+services:
+  agent:
+    build: { context: ., dockerfile: agent-service/Dockerfile }
+    env_file: .env
+    ports: ["8001:8001"]
+  api:
+    build: { context: ., dockerfile: api/Dockerfile }
+    env_file: .env
+    environment: { AGENT_URL: "http://agent:8001" }
+    ports: ["4000:4000"]
+    depends_on: [agent, mongo]
+    volumes: ["./progress:/repo/progress:ro"]
+  web:
+    build: { context: ., dockerfile: web/Dockerfile }
+    ports: ["5173:5173"]
+    depends_on: [api]
+    environment: { API_TARGET: "http://api:4000" }
+  mongo:
+    image: mongo:7
+    ports: ["27017:27017"]
+  ollama:                     # optional SLM without a GPU: docker compose --profile slm up
+    image: ollama/ollama
+    profiles: ["slm"]
+    ports: ["11434:11434"]

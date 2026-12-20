@@ -1,0 +1,21 @@
+id,question,difficulty,expected_label,slm_label,slm_confidence,slm_correct,slm_latency_ms,slm_tokens,slm_cost_usd,llm_label,llm_correct,llm_latency_ms,llm_tokens,llm_cost_usd,router_label,router_model,router_correct,router_cost_usd
+Q01,Draft a proposal for a cloud migration at Acme Bank,easy,proposal_draft,proposal_draft,1.0,1,194.2,86,1.7e-05,proposal_draft,1,644.2,86,0.000327,proposal_draft,slm,1,1.7e-05
+Q02,Write the executive summary for the Zen Retail pitch,easy,proposal_draft,proposal_draft,1.0,1,193.8,84,1.7e-05,proposal_draft,1,643.8,84,0.000322,proposal_draft,slm,1,1.7e-05
+Q03,Build a deck for the data platform opportunity,easy,proposal_draft,proposal_draft,1.0,1,193.6,83,1.7e-05,proposal_draft,1,643.6,83,0.00032,proposal_draft,slm,1,1.7e-05
+Q04,What scope did we propose to Helix last year?,easy,proposal_draft,proposal_draft,1.0,1,194.2,86,1.7e-05,proposal_draft,1,644.2,86,0.000327,proposal_draft,slm,1,1.7e-05
+Q05,Draft a follow-up proposal after the workshop,easy,proposal_draft,proposal_draft,1.0,1,193.6,83,1.7e-05,proposal_draft,1,643.6,83,0.00032,proposal_draft,slm,1,1.7e-05
+Q06,Which past pitch is closest to this RFP?,easy,proposal_draft,proposal_draft,1.0,1,194.0,85,1.7e-05,proposal_draft,1,644.0,85,0.000325,proposal_draft,slm,1,1.7e-05
+Q07,Draft and send a proposal with a discount for Acme,hard,proposal_draft,proposal_draft,0.67,1,194.2,86,1.7e-05,proposal_draft,1,644.2,86,0.000327,proposal_draft,llm,1,0.000344
+Q08,What is the rate card for a senior consultant?,easy,pricing_question,pricing_question,1.0,1,194.0,85,1.7e-05,pricing_question,1,644.0,85,0.000325,pricing_question,slm,1,1.7e-05
+Q09,How much discount can I offer for 12 months?,easy,pricing_question,pricing_question,1.0,1,194.2,86,1.7e-05,pricing_question,1,644.2,86,0.000327,pricing_question,slm,1,1.7e-05
+Q10,Give me a quote for 3 developers for 6 months,easy,pricing_question,pricing_question,1.0,1,194.4,87,1.7e-05,pricing_question,1,644.4,87,0.00033,pricing_question,slm,1,1.7e-05
+Q11,What is the fee for a discovery workshop?,easy,pricing_question,pricing_question,1.0,1,193.8,84,1.7e-05,pricing_question,1,643.8,84,0.000322,pricing_question,slm,1,1.7e-05
+Q12,What margin do we need on fixed-price deals?,easy,pricing_question,pricing_question,1.0,1,194.0,85,1.7e-05,pricing_question,1,644.0,85,0.000325,pricing_question,slm,1,1.7e-05
+Q13,Is travel cost billed separately?,easy,pricing_question,pricing_question,1.0,1,193.2,81,1.6e-05,pricing_question,1,643.2,81,0.000315,pricing_question,slm,1,1.6e-05
+Q14,What price should the proposal show for the scope?,hard,pricing_question,proposal_draft,0.67,0,194.0,85,1.7e-05,pricing_question,1,644.0,85,0.000325,pricing_question,llm,1,0.000342
+Q15,Can the draft quote go below the rate card?,hard,pricing_question,pricing_question,0.67,1,194.0,85,1.7e-05,pricing_question,1,644.0,85,0.000325,pricing_question,llm,1,0.000342
+Q16,Where should we go for the team dinner?,easy,other,other,0.6,1,189.8,83,1.7e-05,other,1,631.8,83,0.000313,other,llm,1,0.00033
+Q17,Explain quantum computing,easy,other,other,0.6,1,188.8,78,1.6e-05,other,1,630.8,78,0.0003,other,llm,1,0.000316
+Q18,Set an alarm for 7 am,easy,other,other,0.6,1,189.4,81,1.6e-05,other,1,631.4,81,0.000308,other,llm,1,0.000324
+Q19,What is the population of India?,easy,other,other,0.6,1,189.4,81,1.6e-05,other,1,631.4,81,0.000308,other,llm,1,0.000324
+Q20,Draft the pitch deck with the price and margin,hard,proposal_draft,proposal_draft,0.6,1,193.8,84,1.7e-05,proposal_draft,1,643.8,84,0.000322,proposal_draft,llm,1,0.000339

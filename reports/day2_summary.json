@@ -1,0 +1,19 @@
+{
+  "project": "sales-proposal",
+  "mode": "mock",
+  "questions": 20,
+  "threshold": 0.75,
+  "slm_accuracy": 0.95,
+  "llm_accuracy": 1.0,
+  "router_accuracy": 1.0,
+  "router_share_on_slm": 0.6,
+  "avg_latency_ms": {
+    "slm": 193.0,
+    "llm": 641.4
+  },
+  "total_cost_usd": {
+    "slm": 0.000336,
+    "llm": 0.006413,
+    "router": 0.002864
+  }
+}

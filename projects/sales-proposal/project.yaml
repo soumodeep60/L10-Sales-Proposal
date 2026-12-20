@@ -1,0 +1,42 @@
+# Project pack: Sales Proposal Builder
+# Values marked CHANGE: are yours to tune during the week. Everything else is shared by all capstones.
+id: sales-proposal
+name: Sales Proposal Builder
+summary: Drafts client proposals from past wins and the rate card, and sends them after approval.
+
+roles:                      # the same two roles in every capstone; titles are domain-specific
+  analyst:
+    title: Sales executive
+    can: [ask, run_check, view_trace]
+  manager:
+    title: Sales director
+    can: [ask, run_check, view_trace, approve]
+
+labels:                     # SLM labels for the router. Keywords are used only by the mock SLM.
+  proposal_draft: ["proposal", "draft", "pitch", "scope", "deck", "write", "executive summary"]
+  pricing_question: ["price", "rate card", "discount", "cost", "quote", "fee", "margin"]
+  other: []
+
+router:
+  confidence_threshold: 0.75   # CHANGE on Day 2 after your comparison (reports/day2_comparison.csv)
+
+risky_action: send_proposal     # the one write action that needs manager approval (Day 3)
+tools:                      # Day 3: the agent's tools; the last one is the risky action
+  - search_past_wins
+  - get_rate_card
+  - build_quote
+  - send_proposal
+
+pii_fields: ["client_contact", "client_email"]   # CHANGE on Day 4: fields redacted from traces
+
+commercial_guardrails:
+  max_discount_pct: 12
+  min_fixed_price_margin_pct: 35
+  currency: INR
+
+limits:
+  max_turns: 8              # CHANGE on Day 5
+  token_budget: 20000       # CHANGE on Day 5
+
+eval:
+  pass_threshold: 0.8       # CHANGE on Day 4: CI gate fails below this score

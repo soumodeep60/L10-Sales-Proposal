@@ -1,0 +1,13 @@
+.env
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.pyc
+progress/status.json
+agent-service/.data/
+submissions/
+progress/TRACKER.md
+progress/tracker.csv
